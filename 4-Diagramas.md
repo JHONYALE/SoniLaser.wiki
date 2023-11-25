@@ -1,4 +1,4 @@
-En el proceso de diseño los diagramas jugaron un papel importante a la hora de hacer realidad nuestro proyecto, pues nos hacían pensar en cada factor a tener en cuenta.
+En el proceso de diseño, los diagramas desempeñaron un papel crucial a la hora de materializar nuestro proyecto, ya que nos obligaban a considerar cada factor necesario.
 
 ## Diagrama de flujo general del proyecto:
 Insertar imagen
