@@ -30,23 +30,35 @@
 # PCB implementada
 
 ## Transmisor
-![WhatsApp Image 2023-11-25 at 5 35 10 PM (3)](https://github.com/JHONYALE/SoniLaser/assets/144410176/34c9f6f7-2ebd-420e-a269-d3cd0464f5c1)
+<p align="center">
+  <img width="531" height="564" src="https://github.com/JHONYALE/SoniLaser/assets/144410176/34c9f6f7-2ebd-420e-a269-d3cd0464f5c1">
+</p>
 
 ## Receptor
-![WhatsApp Image 2023-11-25 at 5 35 10 PM](https://github.com/JHONYALE/SoniLaser/assets/144410176/70ddf4cd-a091-44bc-ade0-5f6a0e099533)
+<p align="center">
+  <img width="531" height="564" src="https://github.com/JHONYALE/SoniLaser/assets/144410176/70ddf4cd-a091-44bc-ade0-5f6a0e099533">
+</p>
 
 # PCB con componentes soldados
 
 ## Transmisor
-![WhatsApp Image 2023-11-25 at 5 35 11 PM](https://github.com/JHONYALE/SoniLaser/assets/144410176/cadbe4ac-d6e7-46a1-923c-98170f821126)
+<p align="center">
+  <img width="531" height="564" src="https://github.com/JHONYALE/SoniLaser/assets/144410176/cadbe4ac-d6e7-46a1-923c-98170f821126">
+</p>
 
 ## Receptor
-![WhatsApp Image 2023-11-25 at 5 35 10 PM (2)](https://github.com/JHONYALE/SoniLaser/assets/144410176/c3e37b22-f9f4-4dd8-945c-32f3fc793482)
+<p align="center">
+  <img width="531" height="564" src="https://github.com/JHONYALE/SoniLaser/assets/144410176/c3e37b22-f9f4-4dd8-945c-32f3fc793482">
+</p>
 
 # PCB con los sensores, actuadores y demás componentes interconectados
 
 ## Transmisor
-![WhatsApp Image 2023-11-25 at 5 35 11 PM](https://github.com/JHONYALE/SoniLaser/assets/144410176/d6b9f3f1-9ae1-4b97-a0f6-507c0b5898dd)
+<p align="center">
+  <img width="531" height="564" src="https://github.com/JHONYALE/SoniLaser/assets/144410176/d6b9f3f1-9ae1-4b97-a0f6-507c0b5898dd">
+</p>
 
 ## Receptor
-![WhatsApp Image 2023-11-25 at 5 35 10 PM (1)](https://github.com/JHONYALE/SoniLaser/assets/144410176/76ad8cad-a7d0-4f89-9603-ec703fdf63fb)
+<p align="center">
+  <img width="531" height="564" src="https://github.com/JHONYALE/SoniLaser/assets/144410176/76ad8cad-a7d0-4f89-9603-ec703fdf63fb">
+</p>
