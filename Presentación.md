@@ -1,1 +1,0 @@
-Bienvenidos a Soniláser, un proyecto desarrollado por estudiantes de Ingeniería Mecatrónica en el área de Taller de Ingeniería Electrónica.
