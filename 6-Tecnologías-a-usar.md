@@ -4,7 +4,7 @@ En esta sección se encuentran los diseños realizados con la ayuda del profesor
 
 ![image](https://github.com/JHONYALE/SoniLaser/assets/144410176/63ec2269-5c15-4e75-9c8d-f5526aca1465)
 
-Se encarga de mandar las variaciones de frecuencia en la luz atreves del diodo laser con la ayuda del Scp32.
+Se encarga de mandar las variaciones de frecuencia en la luz atreves del diodo láser con la ayuda del Scp32.
 
 ## Receptor
 
