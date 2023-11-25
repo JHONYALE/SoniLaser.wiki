@@ -27,8 +27,13 @@
 ## Receptor
 ![image](https://github.com/JHONYALE/SoniLaser/assets/144410176/cf1fda31-1c31-46b2-9a75-6a6ed8239fb1)
 
-Fotografías de la PCB implementada
+# PCB implementada
+![WhatsApp Image 2023-11-25 at 5 35 10 PM (3)](https://github.com/JHONYALE/SoniLaser/assets/144410176/34c9f6f7-2ebd-420e-a269-d3cd0464f5c1)
+![WhatsApp Image 2023-11-25 at 5 35 10 PM](https://github.com/JHONYALE/SoniLaser/assets/144410176/70ddf4cd-a091-44bc-ade0-5f6a0e099533)
 
-Imagen de la PCB con componentes soldados
+# PCB con componentes soldados
+![WhatsApp Image 2023-11-25 at 5 35 11 PM](https://github.com/JHONYALE/SoniLaser/assets/144410176/cadbe4ac-d6e7-46a1-923c-98170f821126)
+![WhatsApp Image 2023-11-25 at 5 35 10 PM (2)](https://github.com/JHONYALE/SoniLaser/assets/144410176/c3e37b22-f9f4-4dd8-945c-32f3fc793482)
 
-Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
+# PCB con los sensores, actuadores y demás componentes interconectados
+![WhatsApp Image 2023-11-25 at 5 35 10 PM (1)](https://github.com/JHONYALE/SoniLaser/assets/144410176/76ad8cad-a7d0-4f89-9603-ec703fdf63fb)
