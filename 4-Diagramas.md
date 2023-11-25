@@ -1,6 +1,7 @@
-## Diagramas de caja negra:
+## Diagrama de caja negra:
 Insertar imagen
 
-## Diagrama de 
+## Diagrama tecnológico:
+Insertar imagen
  
  
