@@ -20,3 +20,6 @@ Mantener una documentación completa y detallada de cada fase del proyecto, incl
 
 ### Evaluación de Costos: 
 Realizar una evaluación detallada de los costos asociados con cada componente y fase del proyecto, considerando alternativas que optimicen el uso de recursos.
+
+### Evaluación Continua del Progreso: 
+Realizar evaluaciones regulares del progreso del proyecto frente a los objetivos establecidos. Ajustar estrategias según sea necesario para asegurar el éxito.
