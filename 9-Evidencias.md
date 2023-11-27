@@ -45,6 +45,7 @@ A continuación, se presentan fotografías que ilustran el estado actual de las 
 * Placa Transmisora
 
 https://github.com/JHONYALE/SoniLaser/blob/main/Placa%20Transmisora.jpeg
+https://github.com/JHONYALE/SoniLaser/blob/main/Placa%20Transmisora%20Part%20Tra.jpeg
 
 * Placa Receptora
 
