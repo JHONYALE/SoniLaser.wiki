@@ -4,6 +4,6 @@ En el proceso de diseño, los diagramas desempeñaron un papel crucial a la hora
 ![](https://github.com/JHONYALE/SoniLaser/blob/main/Diagrama%20De%20Caja%20Negra.png)
 
 ## Diagrama tecnológico:
-Insertar imagen
+![](https://github.com/JHONYALE/SoniLaser/blob/main/Diagrama%20de%20Tecnologia.png)
  
  
