@@ -10,6 +10,10 @@ Hemos seleccionado deliberadamente MDF (fibra de densidad media) como material b
 
 Para la creación del componente clave de nuestro proyecto, se ha empleado el modelado tridimensional (3D) realizado en el programa OnShape. Este enfoque proporciona una representación digital detallada que sirve como base para la fabricación. 
 
+
+![](https://github.com/JHONYALE/SoniLaser/blob/main/Screenshot%20(4).png)
+
+
 Adjunto a este documento, encontrarás los archivos necesarios para proceder con la fabricación.
 
 
