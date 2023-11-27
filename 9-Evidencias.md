@@ -31,6 +31,8 @@ Integración del ESP32
 * Aunque la placa receptora funciona, la transmisora aún presenta problemas.
 * Se está trabajando en una solución para corregir la huella y evitar cortocircuitos.
 
+![](https://github.com/JHONYALE/SoniLaser/blob/e0ff42bd5d638bcfc55647645da4605c04c82f25/WhatsApp%20Image%202023-11-27%20at%207.17.47%20AM%20(1).jpeg)
+
 **6. Evolución del Proyecto:**
 
 **Estado Actual**
