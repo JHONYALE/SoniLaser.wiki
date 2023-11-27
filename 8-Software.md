@@ -1,5 +1,7 @@
 ## Diagramas de flujo sobre las diferentes tareas que realiza el proyecto
 
+![1b140196-7236-4e4c-88ac-6bd64d7f93a8_page-0001](https://github.com/JHONYALE/SoniLaser/assets/145789823/a7ce7df4-1d6e-489f-9783-6431e5a83604)
+
 ## Código sobre las diferentes pruebas unitarias de sensores y actuadores
 
 ````python
