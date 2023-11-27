@@ -1,10 +1,7 @@
 En el proceso de diseño, los diagramas desempeñaron un papel crucial a la hora de materializar nuestro proyecto, ya que nos obligaban a considerar cada factor necesario.
 
-## Diagrama de flujo general del proyecto:
-Insertar imagen
-
 ## Diagrama de caja negra:
-Insertar imagen
+https://github.com/JHONYALE/SoniLaser/blob/main/Diagrama%20De%20Caja%20Negra.png
 
 ## Diagrama tecnológico:
 Insertar imagen
