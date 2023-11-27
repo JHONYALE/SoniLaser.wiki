@@ -49,5 +49,7 @@ https://github.com/JHONYALE/SoniLaser/blob/main/Placa%20Transmisora%20Part%20Tra
 
 * Placa Receptora
 
+https://github.com/JHONYALE/SoniLaser/blob/0be53c1c5fce06dfa306d072bba98c6c1c2c2192/Placa%20Receptora.jpeg
+
 Conclusión:
 A lo largo del proceso, hemos enfrentado diversos desafíos y aprendido valiosas lecciones. La adaptabilidad y la resolución de problemas han sido fundamentales para avanzar en el desarrollo del proyecto SoniLaser. A pesar de los obstáculos, estamos comprometidos con la mejora continua y la búsqueda de soluciones para lograr un proyecto exitoso.
