@@ -43,6 +43,9 @@ Se continúa trabajando en resolver los problemas de la placa transmisora.
 A continuación, se presentan fotografías que ilustran el estado actual de las placas receptora y transmisora. Estas imágenes ofrecen una visión visual de los avances logrados y los desafíos que aún enfrentamos.
 
 * Placa Transmisora
+
+https://github.com/JHONYALE/SoniLaser/blob/main/Placa%20Transmisora.jpeg
+
 * Placa Receptora
 
 Conclusión:
