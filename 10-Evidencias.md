@@ -3,6 +3,8 @@
 **1. Elección del Proyecto:**
 La elección de SoniLaser se basó en un video guía encontrado en YouTube. (Enlace al video en Referentes).   
 
+![](https://github.com/JHONYALE/SoniLaser/blob/main/WhatsApp%20Image%202023-11-29%20at%202.17.51%20PM.jpeg)
+
 **2. Desafíos Iniciales:**
 Integración del ESP32 
 
@@ -30,8 +32,8 @@ Integración del ESP32
 
 * Se logró ajustar las medidas con jumpers.
 * Se solucionaron los problemas de medidas con la utilizacion de jumpers.
-* Aunque la placa receptora funciona, la transmisora aún presenta problemas.
-* Se está trabajando en una solución para corregir la huella y evitar cortocircuitos.
+* Se trabajo en una solución y se pudo corregir la huella. La cual consistió en revisar la soldadura del transistor y realizar las respectivas modificaciones. 
+
 
 ![](https://github.com/JHONYALE/SoniLaser/blob/e0ff42bd5d638bcfc55647645da4605c04c82f25/WhatsApp%20Image%202023-11-27%20at%207.17.47%20AM%20(1).jpeg)
 
@@ -39,12 +41,13 @@ Integración del ESP32
 
 **Estado Actual**
 
-A pesar de los desafíos, la placa receptora funciona satisfactoriamente.
-Se continúa trabajando en resolver los problemas de la placa transmisora.
+* Después de superar los desafíos durante todo el trayecto de la creacion del proyecto, se puede informar que todas las funcionalidades del proyecto SoniLaser operan a la perfección.
+
+* La placa receptora y la transmisora han sido probadas exitosamente, demostrando la efectividad de las soluciones implementadas.
 
 **7. Fotografias**
 
-A continuación, se presentan fotografías que ilustran el estado actual de las placas receptora y transmisora. Estas imágenes ofrecen una visión visual de los avances logrados y los desafíos que aún enfrentamos.
+A continuación, se presentan fotografías que ilustran el estado actual de las placas receptora y transmisora. Estas imágenes ofrecen una visión visual de los avances logrados y los desafíos superados.
 
 * Placa Transmisora
 ![](https://github.com/JHONYALE/SoniLaser/blob/main/Placa%20Transmisora.jpeg)
@@ -53,5 +56,8 @@ A continuación, se presentan fotografías que ilustran el estado actual de las 
 ![](https://github.com/JHONYALE/SoniLaser/blob/0be53c1c5fce06dfa306d072bba98c6c1c2c2192/Placa%20Receptora.jpeg)
 ![](https://github.com/JHONYALE/SoniLaser/blob/0be53c1c5fce06dfa306d072bba98c6c1c2c2192/Placa%20Receptora%20part%20Tras.jpeg)
 
+Por ultimo, se mostrara el resultado final de nuestro proyecto SoniLaser
+
+![](https://github.com/JHONYALE/SoniLaser/blob/main/WhatsApp%20Image%202023-11-29%20at%202.35.40%20PM.jpeg)
 
 _A lo largo del proceso, hemos enfrentado diversos desafíos y aprendido valiosas lecciones. La adaptabilidad y la resolución de problemas han sido fundamentales para avanzar en el desarrollo del proyecto SoniLaser. A pesar de los obstáculos, estamos comprometidos con la mejora continua y la búsqueda de soluciones para lograr un proyecto exitoso._
