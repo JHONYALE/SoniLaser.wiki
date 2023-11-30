@@ -11,7 +11,7 @@ El trabajo en equipo fue esencial para superar desafíos, compartiendo conocimie
 ### Inspiración para Futuros Proyectos: 
 El proyecto sirvió como plataforma inspiradora para futuros proyectos, estimulando la creatividad y el interés por innovaciones tecnológicas en el equipo.
 
-A lo largo del proceso, hemos enfrentado diversos desafíos y aprendido valiosas lecciones. La adaptabilidad y la resolución de problemas han sido fundamentales para avanzar en el desarrollo del proyecto SoniLáser. A pesar de los obstáculos, estamos comprometidos con la mejora continua y la búsqueda de soluciones para lograr un proyecto exitoso.
+_A lo largo del proceso, hemos enfrentado diversos desafíos y aprendido valiosas lecciones. La adaptabilidad y la resolución de problemas han sido fundamentales para avanzar en el desarrollo del proyecto SoniLáser. A pesar de los obstáculos, estamos comprometidos con la mejora continua y la búsqueda de soluciones para lograr un proyecto exitoso._
 
 # Recomendaciones 
 ### Investigación Preliminar: 
