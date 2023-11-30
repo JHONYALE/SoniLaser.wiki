@@ -1,2 +1,2 @@
-# ¡Bienvenidos a la wiki de SoniLaser! 
+#SoniLaser
 Aquí encontraras todo el proceso de desarrollo del Proyecto.
