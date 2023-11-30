@@ -1,2 +1,0 @@
-* **Proyecto Basado en:** [Transmití música a través de un... ¿LÁSER?](https://www.youtube.com/watch?v=rIxPKRCBxRU&t=262s&ab_channel=MundoElectr%C3%B3nica)
-* Gracias al Programa de Formación Integral (ProFI) de la Facultad de Ingeniería Universidad Nacional de Colombia por su aporte con la impresión y formato del Poster.
