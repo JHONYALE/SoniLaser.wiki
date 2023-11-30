@@ -1,4 +1,4 @@
-# SoniLáser
+# SoniLáser🔦〰🎶
 
 ## Integrantes
 
@@ -19,7 +19,10 @@ Este póster es el resultado de nuestra participación en el evento Ingenia Futu
 </p>
 
 ## Resultado final
-![](https://github.com/JHONYALE/SoniLaser/blob/main/WhatsApp%20Image%202023-11-29%20at%202.35.40%20PM.jpeg)
+Les presentamos el prototipo físico de "Sonilasér", un proyecto educativo que explora la transmisión de audio a través de luz láser. Les invitamos a sumergirse en esta innovación, donde la luz se transforma en sonido y viceversa. ¡Disfruten del fruto de nuestro esfuerzo y creatividad!
+<p align="center">
+  <img width="500" height="400" src="https://github.com/JHONYALE/SoniLaser/blob/main/WhatsApp%20Image%202023-11-29%20at%202.35.40%20PM.jpeg">
+</p>
 
 ## Video del proyecto
 En el siguiente video, se hablara sobre la problemática abordada por nuestro proyecto, presentando la solución a este. Además, se mencionara nuestro criterio para la toma de decisiones, destacando las consideraciones clave que guiaron el desarrollo. Desde la perspectiva del usuario, te mostraremos el funcionamiento del proyecto, experimentando sus características. Con valiosas recomendaciones y conclusiones, este video ofrece una visión integral de nuestro proyecto, brindando una comprensión completa de su propósito y ejecución.
